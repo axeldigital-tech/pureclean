@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PureClean - Nettoyage Auto à Domicile</title>
+
+<style>
+body {margin:0;font-family:Arial;background:#0f172a;color:white}
+header{background:#020617;padding:20px;text-align:center;font-size:28px;font-weight:bold}
+header span{color:#22c55e}
+section{padding:40px 20px;max-width:1100px;margin:auto}
+h1,h2{text-align:center}
+.cards{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.card{background:#1e293b;padding:20px;border-radius:15px;width:300px;text-align:center}
+.price{font-size:28px;color:#22c55e;margin:10px 0}
+button{background:#22c55e;border:none;padding:12px 20px;border-radius:10px;font-weight:bold;cursor:pointer}
+form{background:#1e293b;padding:20px;border-radius:15px;max-width:500px;margin:auto}
+input,select{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:none}
+.calendar{margin-top:20px;text-align:center}
+footer{text-align:center;padding:20px;background:#020617;margin-top:40px}
+</style>
+</head>
+
+<body>
+<header>Pure<span>Clean</span></header>
+
+<section>
+<h1>Nettoyage voiture à domicile</h1>
+<p style="text-align:center">Service professionnel directement chez vous</p>
+</section>
+
+<section>
+<h2>Nos Packs</h2>
+<div class="cards">
+<div class="card">
+<h3>Extérieur</h3>
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2" style="width:100%;border-radius:10px">
+<div class="price">39€</div>
+<p>Lavage carrosserie, jantes, vitres</p>
+</div>
+
+<div class="card">
+<h3>Intérieur</h3>
+<img src="https://images.unsplash.com/photo-1583267746897-2cf415887172" style="width:100%;border-radius:10px">
+<div class="price">69€</div>
+<p>Aspiration, plastiques, nettoyage complet</p>
+</div>
+
+<div class="card">
+<h3>Complet</h3>
+<img src="https://images.unsplash.com/photo-1617814076668-7c2d7e6d2f64" style="width:100%;border-radius:10px">
+<div class="price">99€</div>
+<p>Intérieur + extérieur premium</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Réservation</h2>
+<form action="https://formsubmit.co/axelvillard01@gmail.com" method="POST">
+<input type="text" name="Nom" placeholder="Nom" required>
+<input type="tel" name="Téléphone" placeholder="Téléphone" required>
+<input type="email" name="Email" placeholder="Email" required>
+<select name="Pack" required>
+<option value="">Choisir un pack</option>
+<option>Extérieur</option>
+<option>Intérieur</option>
+<option>Complet</option>
+</select>
+<input type="date" name="Date" required>
+<input type="time" name="Heure" required>
+<input type="hidden" name="_captcha" value="false">
+<button type="submit">Réserver</button>
+</form>
+</section>
+
+<footer>
+PureClean - Nettoyage auto à domicile<br>
+Contact: axelvillard01@gmail.com
+</footer>
+
+</body>
+</html>
